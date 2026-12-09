@@ -1,4 +1,4 @@
-# Postilla
+# ReAnnotate
 
 Subtitle editor and transcriber for the Mac, by Obscura Lux Berlin.
 
